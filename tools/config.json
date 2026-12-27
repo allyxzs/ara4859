@@ -1,0 +1,33 @@
+{
+ "n": 4859,
+ "name": "Beachwear Curator",
+ "function": "beachwear curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#06d6a0",
+ "layout": "fitting",
+ "port": 48590,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (beachwear pieces)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"84\" cy=\"34\" r=\"14\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"6\"/><path d=\"M20 78 q14 -12 28 0 q14 12 28 0 q14 -12 28 0 M20 96 q14 -12 28 0 q14 12 28 0 q14 -12 28 0\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
